@@ -16,7 +16,7 @@ Example Response:
 
 ```json
 {
-    "driver":
+    "drivers":[
     {
         "_id": "5535d00bdd66849e0e7b7acb",
         "description": "test test",
@@ -90,5 +90,6 @@ Example Response:
             "first": "Hello"
         }
     }
+]
 }
 ```
