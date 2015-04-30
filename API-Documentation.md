@@ -22,7 +22,7 @@ Example Response:
       "whatsapp": "whatsapp_id",
       "wechat": "wechat_id",
       "facebook": "facebook.com",
-      "avatar_url": "images/avatar/1.jpg",
+      "avatar_url": "http://cambodiansmiles.com/assets/images/avatar/1.jpg",
       "video_url": "https://youtu.be/7nm8suNxLFQ",
       "avaliable": true,
       "driving_years": 10,
