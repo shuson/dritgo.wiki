@@ -12,6 +12,8 @@ All URLs referenced in the documentation have the following base:
 
 Definition: `GET http://api.cambodiansmiles.com/api/drivers`
 
+Example Response:
+
 ```json
 {}
 ```
