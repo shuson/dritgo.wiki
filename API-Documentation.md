@@ -16,74 +16,37 @@ Example Response:
 
 ```json
 {
-    "drivers":[
-      {
-        "_id": "5535d00bdd66849e0e7b7acb",
-        "description": "test test",
-        "phone": "98765432",
-        "email": "test@dritgo.com",
-        "avaliable": true,
-        "video_url": "http://www.youtube.com/watch?v=4eYSpIz2FjU",
-        "driver_source_url": "",
-        "facebook": "",
-        "nickname": "",
-        "short_desc": "",
-        "wechat": "",
-        "whatsapp": "",
-        "avatar":
-        {
-            "public_id": "aftiqlomu02kmnet7bc2",
-            "version": 1429691032,
-            "width": 259,
-            "height": 194,
-            "format": "jpg",
-            "resource_type": "image",
-            "url": "http://res.cloudinary.com/dauggf8ws/image/upload/v1429691032/aftiqlomu02kmnet7bc2.jpg",
-            "secure_url": "https://res.cloudinary.com/dauggf8ws/image/upload/v1429691032/aftiqlomu02kmnet7bc2.jpg"
-        },
-        "created_at": "2015-04-21T04:20:27.000Z",
-        "area":
-        [
-            {
-                "_id": "55418805110eaff90939513d",
-                "name": "DaMaLu"
-            }
-        ],
-        "vehicle":
-        [
-            {
-                "_id": "554187f7110eaff90939513c",
-                "name": "Lorry"
-            }
-        ],
-        "language_written":
-        [
-            {
-                "_id": "554187ea110eaff90939513b",
-                "name": "English"
-            }
-        ],
-        "language_spoken":
-        [
-            {
-                "_id": "554187ea110eaff90939513b",
-                "name": "English"
-            }
-        ],
-        "address":
-        {
-            "country": "zz",
-            "postcode": "zz",
-            "state": "zz",
-            "street1": "zz",
-            "suburb": "zz"
-        },
-        "name":
-        {
-            "last": "Me",
-            "first": "Hello"
-        }
-      }
+  "drivers": [
+    {
+      "id": "553bf77328d94985292b331d",
+      "first_name": "John",
+      "last_name": "Smith",
+      "nickname": "Johnny",
+      "short_desc": "Short description",
+      "description": "Description",
+      "phone": "1234567",
+      "email": "john@example.com",
+      "source_url": "",
+      "video_url": "https://youtu.be/7nm8suNxLFQ",
+      "facebook_url": "facebook.com",
+      "wechat_id": "wechat_id",
+      "whatsapp_id": "whatsapp_id",
+      "cities": [
+        "Phnom Penh"
+      ],
+      "vehicles": [
+        "Tuk Tuk"
+      ],
+      "languages_spoken": [
+        "English",
+        "Khmer"
+      ],
+      "languages_written": [
+        "English",
+        "Khmer"
+      ],
+      "created_at": "2015-04-26T12:22:11.000Z"
+    }
   ]
 }
 ```
